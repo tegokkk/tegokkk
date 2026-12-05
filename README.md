@@ -34,3 +34,14 @@
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=plastic&logo=vercel&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=plastic&logo=netlify&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=plastic&logo=vitest&logoColor=white)
+
+## Featured Projects
+
+| Project | What it does |
+| --- | --- |
+| [ABSENAPEL](https://github.com/tegokkk/ABSENAPEL) | Student attendance with GPS validation, live selfies, leave requests, and attendance reports. |
+| [DECORMOMENT.BDL](https://github.com/tegokkk/DECORMOMENT.BDL) | Acrylic greeting board rental catalog in Bandar Lampung with WhatsApp ordering. |
+| [KonterKuota](https://github.com/tegokkk/E-COMMERCE) | Directory of mobile credit shops and data packages, with location filters and WhatsApp contact. |
+| [POINTER PHOTOBOOTH](https://github.com/tegokkk/PHOTOBOOTH1) | Browser-based photobooth with custom frames, per-slot retakes, 4R printing, and QR sharing. |
+| [TEGO.DEV](https://github.com/tegokkk/portoo) | Personal portfolio featuring my projects, skills, certificates, and CV. |
+| [VenueConnect Polinela](https://github.com/tegokkk/venueconnect) | Campus venue booking with availability calendars, scheduling conflict prevention, and reports. |
