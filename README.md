@@ -45,3 +45,12 @@
 | [POINTER PHOTOBOOTH](https://github.com/tegokkk/PHOTOBOOTH1) | Browser-based photobooth with custom frames, per-slot retakes, 4R printing, and QR sharing. |
 | [TEGO.DEV](https://github.com/tegokkk/portoo) | Personal portfolio featuring my projects, skills, certificates, and CV. |
 | [VenueConnect Polinela](https://github.com/tegokkk/venueconnect) | Campus venue booking with availability calendars, scheduling conflict prevention, and reports. |
+
+## About Me
+
+- Based in Bandar Lampung, Indonesia.
+- Studying D3 Informatics Management at Politeknik Negeri Lampung.
+- Focused on full-stack web development: responsive interfaces, REST APIs, and relational databases.
+- Open to project collaborations and development opportunities.
+
+Explore my work at [tegosaputra.web.id](https://tegosaputra.web.id/) or reach me at [tegosaputra02@gmail.com](mailto:tegosaputra02@gmail.com).
