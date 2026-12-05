@@ -2,7 +2,7 @@
 
 ## Socials:
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=plastic&logo=instagram&logoColor=white)](https://www.instagram.com/tegosaputra_/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=plastic&logo=instagram&logoColor=white)](https://www.instagram.com/tegosptraa_/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic&logoColor=white)](https://www.linkedin.com/in/tego-saputra-893782383/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-003E7F?style=plastic&logo=googlechrome&logoColor=white)](https://tegosaputra.web.id/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=plastic&logo=gmail&logoColor=white)](mailto:tegosaputra02@gmail.com)
